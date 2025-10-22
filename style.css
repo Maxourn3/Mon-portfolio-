@@ -1,0 +1,14 @@
+:root{--cp: #4A90E2; --cs: #2C3E50; --ct:#333333; --cf:#F4F4F4;}
+body{font-family: Arial, sans-serif; margin:0; padding:0; background-color: var(--cf); color: var(--ct);}
+header {text-align: center; background-color: var(--cs); color: white; padding: 60px 20px;}
+.photo-profil{width:150px; height: 150px; border-radius: 50%; object-fit: cover; border: 5px solid var(--cp); margin-bottom: 20px }
+max-width: 800px; margin: 20px auto; padding: 0 15px; 
+section {background-color: white; padding: 20px 30px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);}
+section h3{color: var(--cp); border-bottom: 2px solid var(--cp); padding-bottom: 2px; margin-top: 0;}
+#a-propos p{text-align: left;}
+table{width :100%; border-collapse: collapse; margin-top: 20px }
+th, td{border: 1px solid #ddd; padding: 12px; text-align: left;}
+thead tr{background-color: var(--cp); color: white;}
+tbody tr:nth-child(even){background-color: #f9f9f9;}
+#competences ul, #Hobbies ul{list-style-type: none; padding: 0; margin: 0;}
+#competences li,#Hobbies li {background-color: #f0f0f0; padding: 8px 15px; margin-bottom: 8px; border-left: 5px solid var(--cp); border-radius: 4px;}
